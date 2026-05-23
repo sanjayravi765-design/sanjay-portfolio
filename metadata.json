@@ -1,0 +1,6 @@
+{
+  "name": "Sanjay R - AI Portfolio & Playground",
+  "description": "Premium developer portfolio of Sanjay R, B.Tech in AI & Data Science. Features real-time AI admissions agent simulations, the AgroVision Crop Core ML scanner, and a generative AI Digital Twin recruiter chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
